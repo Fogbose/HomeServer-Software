@@ -1,5 +1,9 @@
 # Windows, Android, iOS and Linux clients
 
+This guide covers household applications. Administration and monitoring have
+their own [repository](https://github.com/Fogbose/HomeServer-Monitoring) and
+[module boundary](modules.md); family accounts should not receive its privileges.
+
 Replace `https://cloud.example.org` with your own private HTTPS origin. Each
 person needs their own Nextcloud account and the required shares. Connect to
 your authorized private network first (for example Tailscale). Do not expose

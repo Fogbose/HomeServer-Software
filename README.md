@@ -3,6 +3,10 @@
 Optional software modules for an existing Nextcloud 34 installation, independent
 of the host, VPN and storage implementation. Project code is [MIT](LICENSE).
 Infrastructure lives in [HomeServer](https://github.com/Fogbose/HomeServer).
+Monitoring and its administration/SSO architecture live separately in
+[HomeServer-Monitoring](https://github.com/Fogbose/HomeServer-Monitoring).
+Neither control plane is a Maison feature or an additional household application.
+See [module boundaries](docs/modules.md).
 
 ## Modules
 
